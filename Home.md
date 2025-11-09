@@ -8,6 +8,7 @@ Device Timestamp, Glucose
 
 ### Formatting the information
 On the first column you should have Timestamp, formatted as **yyyy-MM-dd HH:mm**
+
 On the second column you should have Glucose data, formatted as number with no decimals
 
 ## Shortcut link
