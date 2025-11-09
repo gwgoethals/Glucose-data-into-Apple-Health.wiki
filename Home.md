@@ -1,9 +1,9 @@
-Welcome to the Glucose-data-into-Apple-Health wiki!
+# Welcome to the Glucose-data-into-Apple-Health wiki!
 
-CSV File format
+## CSV File format:
 The CSV file format better works if CSV UTF-8
 
-Formatting the information
+## Formatting the information
 The file should have a header, for exapmle:
 Device Timestamp, Glucose
 
@@ -11,7 +11,7 @@ On the first column you should have Timestamp, formatted as **yyyy-MM-dd HH:mm**
 On the second column you should have Glucose data, formatted as number with no decimals
 
 
-The Shortcut Link to add it to your shortcuts is the following: https://www.icloud.com/shortcuts/5826cbc78c6f464299563bbe4c3eedd5
+The Shortcut Link to add it to your shortcuts is the following: [text](https://www.icloud.com/shortcuts/5826cbc78c6f464299563bbe4c3eedd5)
 
 That's it.
 
