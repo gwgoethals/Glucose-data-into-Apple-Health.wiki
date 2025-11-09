@@ -10,4 +10,12 @@ Device Timestamp, Glucose
 On the first column you should have Timestamp, formatted as **yyyy-MM-dd HH:mm**
 On the second column you should have Glucose data, formatted as number with no decimals
 
+
+The Shortcut Link to add it to your shortcuts is the following: https://www.icloud.com/shortcuts/5826cbc78c6f464299563bbe4c3eedd5
+
 That's it.
+
+
+P.S. If you are importing large amount of data, as it will be from any Freestyle Libre or other CGM; go to your
+Settings->Apps-> Shortcuts -> *then allow it to import data, can't recall exactly the name
+Also do the same with  Apps->Health-> allow Data Access Devices->Shortcuts 
