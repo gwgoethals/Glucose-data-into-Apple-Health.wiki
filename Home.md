@@ -20,3 +20,12 @@ That's it.
 P.S. If you are importing large amount of data, as it will be from any Freestyle Libre or other CGM; go to your
 Settings->Apps-> Shortcuts -> *then allow it to import data, can't recall exactly the name
 Also do the same with  Apps->Health-> allow Data Access Devices->Shortcuts 
+
+
+P.S.2. Example
+## Data Format
+| Device Timestamp | Glucose |
+|------------------|----------|
+| 2025-01-01 08:00 | 90 |
+| 2025-01-01 08:30 | 94 |
+| 2025-01-01 09:00 | 100 |
